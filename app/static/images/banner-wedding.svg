@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Wedding Edit banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdfefe"/>
+      <stop offset="100%" stop-color="#e8f0ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="520" rx="48" fill="url(#bg)"/>
+  <circle cx="986" cy="128" r="136" fill="#0f1412" opacity="0.08"/>
+  <circle cx="184" cy="112" r="120" fill="#a7c7b2" opacity="0.14"/>
+  <g transform="translate(700 52)">
+    <path d="M20 340 140 76l184 260c-102 78-228 82-304 4Z" fill="#ffffff" opacity="0.92"/>
+    <path d="M70 332 160 128l136 202c-70 44-154 46-226 2Z" fill="#0f2a1c" opacity="0.18"/>
+    <g fill="#0f2a1c">
+      <circle cx="86" cy="108" r="42"/>
+      <circle cx="184" cy="56" r="46"/>
+      <circle cx="266" cy="120" r="42"/>
+      <circle cx="226" cy="190" r="38"/>
+    </g>
+    <g fill="#a7c7b2">
+      <ellipse cx="126" cy="170" rx="18" ry="52" transform="rotate(-24 126 170)"/>
+      <ellipse cx="218" cy="154" rx="18" ry="54" transform="rotate(18 218 154)"/>
+      <ellipse cx="160" cy="238" rx="14" ry="40" transform="rotate(-8 160 238)"/>
+    </g>
+  </g>
+  <text x="86" y="164" font-size="30" font-family="Trebuchet MS, Segoe UI, sans-serif" fill="#0f2a1c" letter-spacing="3">BLOOM FLOW</text>
+  <text x="86" y="258" font-size="74" font-family="Palatino Linotype, Georgia, serif" fill="#0f1412">Wedding Edit</text>
+  <text x="86" y="320" font-size="34" font-family="Trebuchet MS, Segoe UI, sans-serif" fill="#3f4d44">Soft white florals for a calm ceremony</text>
+  <rect x="86" y="364" width="208" height="54" rx="20" fill="#0f1412" opacity="0.86"/>
+  <text x="190" y="399" text-anchor="middle" font-size="24" font-family="Trebuchet MS, Segoe UI, sans-serif" fill="#ffffff" letter-spacing="2">SHOP NOW</text>
+</svg>

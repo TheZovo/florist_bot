@@ -1,0 +1,34 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: florist_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: florist
+      POSTGRES_USER: florist
+      POSTGRES_PASSWORD: florist
+    volumes:
+      - florist_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U florist -d florist"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    container_name: florist_app
+    restart: unless-stopped
+    env_file:
+      - .env
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    volumes:
+      - florist_uploads:/app/app/static/uploads
+
+volumes:
+  florist_pg_data:
+  florist_uploads:
